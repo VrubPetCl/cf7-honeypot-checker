@@ -1,0 +1,1 @@
+{"version":1,"defects":[],"times":{"CF7SFLoggerTest::test_log_to_db_caps_at_100":0.002,"CF7SFLoggerTest::test_log_to_db_less_than_100":0,"CF7SFLoggerTest::test_log_to_db_empty":0}}

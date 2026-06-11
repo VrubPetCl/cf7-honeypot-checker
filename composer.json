@@ -1,0 +1,14 @@
+{
+    "name": "vrbpetcl/cf7-honeypot-checker",
+    "description": "CF7 Spam Filter",
+    "type": "wordpress-plugin",
+    "require-dev": {
+        "phpunit/phpunit": "^9.0",
+        "lucatume/wp-browser": "^3.0"
+    },
+    "autoload": {
+        "classmap": [
+            "cf7-spam-filter/includes/"
+        ]
+    }
+}
